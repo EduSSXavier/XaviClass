@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 01 · Slides · Introdução à Programação · XAVICLASS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="../../css/style_slides.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="topbar">
+    <div class="brand">
+      XAVICLASS
+      <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+    </div>
+    <a href="aula-01.html" class="btn-voltar">
+      <i class="fas fa-arrow-left"></i> Voltar à Aula
+    </a>
+  </div>
+
+  <!-- BARRA DE PROGRESSO -->
+  <div class="progress-wrapper">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- PALCO DOS SLIDES -->
+  <div class="stage" id="stage">
+
+    <!-- SLIDE 1 · CAPA -->
+    <div class="slide capa ativo" data-slide="0">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>PROGRAMAÇÃO I</span>
+      </div>
+      <div class="slide-scroll">
+        <h1>INTRODUÇÃO À<br>PROGRAMAÇÃO</h1>
+        <div class="capa-sub">AULA 01</div>
+        <div class="capa-info">Prof. Dr. Exemplo · 2025 / 1º Semestre</div>
+        <div class="capa-badge"><i class="fas fa-microchip"></i> FUNDAMENTOS</div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">01</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 · OBJETIVOS -->
+    <div class="slide" data-slide="1">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-bullseye" style="color:#ff0; margin-right:12px;"></i>OBJETIVOS DA AULA</h2>
+        <ul>
+          <li>Compreender o conceito de <strong style="color:#0ff;">algoritmo</strong> e sua importância.</li>
+          <li>Identificar os componentes básicos de um programa de computador.</li>
+          <li>Diferenciar <strong style="color:#0ff;">linguagens de programação</strong> de alto e baixo nível.</li>
+          <li>Reconhecer a estrutura de um programa: entrada, processamento e saída.</li>
+          <li>Escrever os primeiros algoritmos simples em pseudocódigo.</li>
+        </ul>
+        <div class="destaque-box yellow">
+          <div class="destaque-label"><i class="fas fa-star"></i> Competência central</div>
+          <p>Ao final desta aula, você será capaz de descrever a lógica por trás de um programa antes mesmo de escrever código.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">02</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 3 · O QUE É UM ALGORITMO -->
+    <div class="slide" data-slide="2">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-cogs" style="color:#0ff; margin-right:12px;"></i>O QUE É UM ALGORITMO?</h2>
+        <div class="two-cols">
+          <div>
+            <p style="margin-bottom:1rem;"><strong style="color:#0ff;">Definição:</strong> sequência finita e ordenada de instruções para resolver um problema.</p>
+            <ul>
+              <li><strong style="color:#0f0;">Finitude:</strong> deve terminar após um número finito de passos.</li>
+              <li><strong style="color:#0f0;">Precisão:</strong> cada passo deve ser claro e sem ambiguidade.</li>
+              <li><strong style="color:#0f0;">Entrada:</strong> pode receber dados iniciais.</li>
+              <li><strong style="color:#0f0;">Saída:</strong> produz um resultado final.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="destaque-box">
+              <div class="destaque-label"><i class="fas fa-lightbulb"></i> Exemplo do cotidiano</div>
+              <p>Uma receita de bolo é um algoritmo: ingredientes (entrada), passos (processamento) e bolo pronto (saída).</p>
+            </div>
+            <div class="destaque-box yellow" style="margin-top:1rem;">
+              <div class="destaque-label"><i class="fas fa-code"></i> Em programação</div>
+              <p>Algoritmos são expressos em <strong>pseudocódigo</strong> ou em uma linguagem de programação.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">03</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 4 · ENTRADA, PROCESSAMENTO E SAÍDA -->
+    <div class="slide" data-slide="3">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-exchange-alt" style="color:#0f0; margin-right:12px;"></i>ENTRADA · PROCESSAMENTO · SAÍDA</h2>
+        <div class="two-cols">
+          <div>
+            <div class="destaque-box">
+              <div class="destaque-label"><i class="fas fa-sign-in-alt"></i> Entrada</div>
+              <p>Dados fornecidos ao programa: teclado, arquivo, sensor, rede.</p>
+            </div>
+            <div class="destaque-box" style="margin-top:1rem;">
+              <div class="destaque-label"><i class="fas fa-cog"></i> Processamento</div>
+              <p>Cálculos, comparações e transformações realizadas pelas instruções.</p>
+            </div>
+          </div>
+          <div>
+            <div class="destaque-box yellow">
+              <div class="destaque-label"><i class="fas fa-sign-out-alt"></i> Saída</div>
+              <p>Resultado exibido ao usuário: tela, impressora, arquivo ou outra interface.</p>
+            </div>
+            <div class="code-block"><span class="code-comment">// Exemplo conceitual</span>
+  ENTRADA:  dois números (a, b)
+  PROCESSO: soma ← a + b
+  SAÍDA:    exibir soma</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">04</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 5 · LINGUAGENS DE PROGRAMAÇÃO -->
+    <div class="slide" data-slide="4">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-code" style="color:#ff0; margin-right:12px;"></i>LINGUAGENS DE PROGRAMAÇÃO</h2>
+        <div class="two-cols">
+          <div>
+            <h3>Baixo nível</h3>
+            <ul>
+              <li>Próximas do hardware.</li>
+              <li>Ex.: <strong style="color:#0ff;">Assembly</strong>.</li>
+              <li>Maior controle, menor portabilidade.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Alto nível</h3>
+            <ul>
+              <li>Próximas da linguagem humana.</li>
+              <li>Ex.: <strong style="color:#0ff;">Python, C, Java, JavaScript</strong>.</li>
+              <li>Maior legibilidade e produtividade.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="destaque-box red" style="margin-top:1.2rem;">
+          <div class="destaque-label"><i class="fas fa-exclamation-triangle"></i> Atenção</div>
+          <p>A escolha da linguagem depende do problema, do desempenho exigido e do ecossistema disponível.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">05</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 6 · PRIMEIRO ALGORITMO -->
+    <div class="slide" data-slide="5">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-terminal" style="color:#0ff; margin-right:12px;"></i>PRIMEIRO ALGORITMO</h2>
+        <p style="margin-bottom:0.8rem;">Pseudocódigo para calcular a média de duas notas:</p>
+        <div class="code-block"><span class="code-comment">// Algoritmo: média de duas notas</span>
+  INÍCIO
+    LER nota1
+    LER nota2
+    media ← (nota1 + nota2) / 2
+    ESCREVER "Média: ", media
+  FIM</div>
+        <div class="destaque-box yellow" style="margin-top:1.2rem;">
+          <div class="destaque-label"><i class="fas fa-pen"></i> Atividade rápida</div>
+          <p>Escreva um algoritmo que leia um número e informe se ele é <strong>par</strong> ou <strong>ímpar</strong>.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">06</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 7 · RESUMO -->
+    <div class="slide" data-slide="6">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 01 · INTRODUÇÃO À PROGRAMAÇÃO</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-check-circle" style="color:#0f0; margin-right:12px;"></i>RESUMO DA AULA</h2>
+        <ul>
+          <li>Algoritmo = sequência finita de passos para resolver um problema.</li>
+          <li>Todo programa tem <strong style="color:#0ff;">entrada</strong>, <strong style="color:#0ff;">processamento</strong> e <strong style="color:#0ff;">saída</strong>.</li>
+          <li>Linguagens de alto nível são mais legíveis; baixo nível, mais próximas do hardware.</li>
+          <li>Pseudocódigo ajuda a planejar a lógica antes de codificar.</li>
+        </ul>
+        <div class="destaque-box" style="margin-top:1.2rem;">
+          <div class="destaque-label"><i class="fas fa-arrow-right"></i> Próxima aula</div>
+          <p>Estruturas de Controle: condicionais (<strong>if/else</strong>) e laços (<strong>while/for</strong>).</p>
+        </div>
+        <div class="destaque-box red" style="margin-top:1rem;">
+          <div class="destaque-label"><i class="fas fa-tasks"></i> Atividade de fixação</div>
+          <p>Realize o <strong>Quiz 01</strong> disponível na página da aula para testar seus conhecimentos.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">07</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CONTROLES -->
+  <div class="controls">
+    <button class="btn-nav" id="btnAnterior" onclick="mudarSlide(-1)">
+      <i class="fas fa-chevron-left"></i> Anterior
+    </button>
+    <span class="slide-indicator" id="indicador">1 / 7</span>
+    <button class="btn-nav" id="btnProximo" onclick="mudarSlide(1)">
+      Próximo <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+<script src="../../js/navegacao_slides.js"></script>

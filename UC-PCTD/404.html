@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 · Sinal Perdido · NEON CLASS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/style_geral.css">
+  <link rel="stylesheet" href="css/style_404.css">
+</head>
+<body>
+<div class="erro-container">
+
+  <div class="erro-simbolo">
+    <i class="fas fa-satellite-dish"></i>
+  </div>
+
+  <div class="erro-codigo">404</div>
+
+  <h1 class="erro-titulo">Ops... Cadê?</h1>
+
+  <p class="erro-mensagem">
+    A página que você tentou acessar <strong>não foi encontrada</strong> neste repositório.
+    O link pode estar quebrado, o arquivo pode ter sido movido ou a rota nunca existiu.
+  </p>
+
+  <!-- Painel de diagnóstico decorativo -->
+  <div class="diagnostico">
+    <div class="linha">
+      <span class="chave">STATUS</span>
+      <span class="valor erro">404 · NOT FOUND</span>
+    </div>
+    <div class="linha">
+      <span class="chave">ROTA</span>
+      <span class="valor" id="rotaAtual">/...</span>
+    </div>
+    <div class="linha">
+      <span class="chave">CONEXÃO</span>
+      <span class="valor ok">ESTÁVEL</span>
+    </div>
+    <div class="linha">
+      <span class="chave">REPOSITÓRIO</span>
+      <span class="valor ok">ONLINE</span>
+    </div>
+  </div>
+
+  <!-- Ações -->
+  <div class="acoes">
+    <a href="index.html" class="btn-acao primario">
+      <i class="fas fa-house"></i> Ir ao Início
+    </a>
+    <a href="javascript:history.back()" class="btn-acao secundario">
+      <i class="fas fa-arrow-left"></i> Página Anterior
+    </a>
+  </div>
+
+  <div class="erro-rodape">
+    <i class="fas fa-bolt"></i> NEON CLASS · REPOSITÓRIO DE AULAS
+  </div>
+
+</div>
+
+<script src="js/erro404.js"></script>
+</body>
+</html>

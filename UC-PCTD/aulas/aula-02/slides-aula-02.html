@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula 02 · Slides · Estruturas de Controle · XAVICLASS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="../../css/style_slides.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="topbar">
+    <div class="brand">
+      XAVICLASS
+      <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+    </div>
+    <a href="aula-02.html" class="btn-voltar">
+      <i class="fas fa-arrow-left"></i> Voltar à Aula
+    </a>
+  </div>
+
+  <!-- BARRA DE PROGRESSO -->
+  <div class="progress-wrapper">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- PALCO DOS SLIDES -->
+  <div class="stage" id="stage">
+
+    <!-- SLIDE 1 · CAPA -->
+    <div class="slide capa ativo" data-slide="0">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>PROGRAMAÇÃO I</span>
+      </div>
+      <div class="slide-scroll">
+        <h1>ESTRUTURAS DE<br>CONTROLE</h1>
+        <div class="capa-sub">AULA 02</div>
+        <div class="capa-info">Prof. Xavier · 2027 / 1º Semestre</div>
+        <div class="capa-badge"><i class="fas fa-code-branch"></i> FLUXO DE EXECUÇÃO</div>        
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">01</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 · OBJETIVOS -->
+    <div class="slide" data-slide="1">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-bullseye" style="color:#ff0; margin-right:12px;"></i>OBJETIVOS DA AULA</h2>
+        <ul>
+          <li>Compreender o conceito de <strong style="color:#0ff;">fluxo de execução</strong> de um programa.</li>
+          <li>Diferenciar estruturas <strong style="color:#0ff;">condicionais</strong> de estruturas de <strong style="color:#0ff;">repetição</strong>.</li>
+          <li>Utilizar corretamente <strong>if</strong>, <strong>else if</strong> e <strong>else</strong>.</li>
+          <li>Utilizar <strong>switch/case</strong> para múltiplas escolhas.</li>
+          <li>Escrever algoritmos que tomem decisões com base em condições.</li>
+        </ul>
+        <div class="destaque-box yellow">
+          <div class="destaque-label"><i class="fas fa-star"></i> Competência central</div>
+          <p>Ao final desta aula, você será capaz de controlar o fluxo de um programa para que ele execute caminhos diferentes conforme os dados de entrada.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">02</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 3 · FLUXO DE EXECUÇÃO -->
+    <div class="slide" data-slide="2">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-route" style="color:#0ff; margin-right:12px;"></i>FLUXO DE EXECUÇÃO</h2>
+        <p style="margin-bottom:1rem;">Por padrão, um programa executa as instruções <strong style="color:#0ff;">sequencialmente</strong>, de cima para baixo. As estruturas de controle alteram essa ordem.</p>
+        <div class="two-cols">
+          <div class="destaque-box">
+            <div class="destaque-label"><i class="fas fa-random"></i> Condicionais</div>
+            <p>Escolhem <strong>qual caminho</strong> seguir com base em uma condição (<em>if/else</em>).</p>
+          </div>
+          <div class="destaque-box yellow">
+            <div class="destaque-label"><i class="fas fa-redo"></i> Repetição</div>
+            <p>Executam um bloco <strong>várias vezes</strong> enquanto uma condição for verdadeira (<em>while/for</em>).</p>
+          </div>
+        </div>
+        <div class="code-block" style="margin-top:1.2rem;"><span class="code-comment">// Fluxo sequencial (sem controle)</span>
+  ler nota
+  calcular media
+  escrever media
+  <span class="code-comment">// Fluxo condicional (com controle)</span>
+  ler nota
+  <span class="code-keyword">se</span> nota &gt;= 7 <span class="code-keyword">então</span> escrever "Aprovado"
+  <span class="code-keyword">senão</span> escrever "Reprovado"</div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">03</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 4 · IF / ELSE -->
+    <div class="slide" data-slide="3">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-code-branch" style="color:#0f0; margin-right:12px;"></i>CONDICIONAL: IF / ELSE</h2>
+        <p style="margin-bottom:0.8rem;">Executa um bloco se a condição for <strong style="color:#0f0;">verdadeira</strong> e outro bloco se for <strong style="color:#f44;">falsa</strong>.</p>
+        <div class="code-block"><span class="code-comment">// Sintaxe geral</span>
+  <span class="code-keyword">se</span> (condição) {
+      <span class="code-comment">// bloco executado se VERDADEIRO</span>
+  }
+  <span class="code-keyword">senão</span> {
+      <span class="code-comment">// bloco executado se FALSO</span>
+  }</div>
+        <div class="destaque-box yellow">
+          <div class="destaque-label"><i class="fas fa-lightbulb"></i> Exemplo prático</div>
+          <div class="code-block" style="margin-top:0.6rem;"><span class="code-keyword">se</span> (idade &gt;= 18) {
+      escrever("Maior de idade");
+  } <span class="code-keyword">senão</span> {
+      escrever("Menor de idade");
+  }</div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">04</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 5 · ELSE IF -->
+    <div class="slide" data-slide="4">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-sitemap" style="color:#ff0; margin-right:12px;"></i>MÚLTIPLAS CONDIÇÕES: ELSE IF</h2>
+        <p style="margin-bottom:0.8rem;">Permite testar <strong style="color:#0ff;">várias condições em sequência</strong>. A primeira verdadeira é executada; as demais são ignoradas.</p>
+        <div class="code-block"><span class="code-keyword">se</span> (nota &gt;= 9) {
+      conceito ← "A";
+  } <span class="code-keyword">senão se</span> (nota &gt;= 7) {
+      conceito ← "B";
+  } <span class="code-keyword">senão se</span> (nota &gt;= 5) {
+      conceito ← "C";
+  } <span class="code-keyword">senão</span> {
+      conceito ← "D";
+  }</div>
+        <div class="destaque-box red">
+          <div class="destaque-label"><i class="fas fa-exclamation-triangle"></i> Atenção</div>
+          <p>A <strong>ordem</strong> das condições importa. Testar <code>nota &gt;= 5</code> antes de <code>nota &gt;= 9</code> faria todos os alunos com nota alta receberem "C".</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">05</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 6 · SWITCH / CASE -->
+    <div class="slide" data-slide="5">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-list-ul" style="color:#0ff; margin-right:12px;"></i>ESCOLHA MÚLTIPLA: SWITCH / CASE</h2>
+        <p style="margin-bottom:0.8rem;">Alternativa ao <em>else if</em> quando se compara <strong style="color:#0ff;">o mesmo valor</strong> com várias opções fixas.</p>
+        <div class="two-cols">
+          <div class="code-block"><span class="code-keyword">escolha</span> (opcao) {
+    <span class="code-keyword">caso</span> 1:
+      escrever("Novo jogo");
+      <span class="code-keyword">pare</span>;
+    <span class="code-keyword">caso</span> 2:
+      escrever("Carregar");
+      <span class="code-keyword">pare</span>;
+    <span class="code-keyword">caso</span> 3:
+      escrever("Sair");
+      <span class="code-keyword">pare</span>;
+    <span class="code-keyword">padrão</span>:
+      escrever("Opção inválida");
+  }</div>
+          <div>
+            <div class="destaque-box">
+              <div class="destaque-label"><i class="fas fa-check"></i> Quando usar</div>
+              <p>Quando há muitas opções discretas e bem definidas (menus, dias da semana, códigos de erro).</p>
+            </div>
+            <div class="destaque-box red" style="margin-top:1rem;">
+              <div class="destaque-label"><i class="fas fa-times"></i> Evite</div>
+              <p>Para intervalos numéricos (ex.: <em>nota &gt;= 7</em>) — nesse caso, prefira <em>if/else if</em>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">06</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 7 · OPERADORES LÓGICOS -->
+    <div class="slide" data-slide="6">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-calculator" style="color:#0f0; margin-right:12px;"></i>OPERADORES LÓGICOS</h2>
+        <div class="two-cols">
+          <div>
+            <h3>Relacionais</h3>
+            <ul>
+              <li><code style="color:#ff0;">==</code> igual a</li>
+              <li><code style="color:#ff0;">!=</code> diferente de</li>
+              <li><code style="color:#ff0;">&gt;</code> maior que</li>
+              <li><code style="color:#ff0;">&lt;</code> menor que</li>
+              <li><code style="color:#ff0;">&gt;=</code> maior ou igual</li>
+              <li><code style="color:#ff0;">&lt;=</code> menor ou igual</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Lógicos</h3>
+            <ul>
+              <li><code style="color:#ff0;">E</code> (AND) — ambos verdadeiros</li>
+              <li><code style="color:#ff0;">OU</code> (OR) — pelo menos um verdadeiro</li>
+              <li><code style="color:#ff0;">NÃO</code> (NOT) — inverte o valor</li>
+            </ul>
+          </div>
+        </div>
+        <div class="destaque-box yellow" style="margin-top:1rem;">
+          <div class="destaque-label"><i class="fas fa-code"></i> Exemplo combinado</div>
+          <div class="code-block" style="margin-top:0.6rem;"><span class="code-keyword">se</span> (idade &gt;= 18 <span class="code-keyword">E</span> possui_cnh) {
+      escrever("Pode dirigir");
+  }</div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">07</span>
+      </div>
+    </div>
+
+    <!-- SLIDE 8 · RESUMO -->
+    <div class="slide" data-slide="7">
+      <div class="slide-header">
+        <span class="slide-brand">XAVICLASS</span>
+        <span>AULA 02 · ESTRUTURAS DE CONTROLE</span>
+      </div>
+      <div class="slide-scroll">
+        <h2><i class="fas fa-check-circle" style="color:#0f0; margin-right:12px;"></i>RESUMO DA AULA</h2>
+        <ul>
+          <li>Estruturas de controle alteram o <strong style="color:#0ff;">fluxo sequencial</strong> do programa.</li>
+          <li><strong>if/else</strong> executa caminhos alternativos com base em condições.</li>
+          <li><strong>else if</strong> permite testar várias condições em sequência — a ordem importa.</li>
+          <li><strong>switch/case</strong> é ideal para comparar um valor com opções fixas.</li>
+          <li>Operadores <strong>relacionais</strong> e <strong>lógicos</strong> constroem condições compostas.</li>
+        </ul>
+        <div class="destaque-box" style="margin-top:1.2rem;">
+          <div class="destaque-label"><i class="fas fa-arrow-right"></i> Próxima aula</div>
+          <p>Estruturas de Repetição: <strong>while</strong>, <strong>for</strong> e <strong>do-while</strong>.</p>
+        </div>
+        <div class="destaque-box red" style="margin-top:1rem;">
+          <div class="destaque-label"><i class="fas fa-tasks"></i> Atividade de fixação</div>
+          <p>Realize o <strong>Desafio de fixação</strong> disponível na página da aula para praticar condicionais.</p>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>XAVICLASS · REPOSITÓRIO DE AULAS</span>
+        <span class="slide-numero">08</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CONTROLES -->
+  <div class="controls">
+    <button class="btn-nav" id="btnAnterior" onclick="mudarSlide(-1)">
+      <i class="fas fa-chevron-left"></i> Anterior
+    </button>
+    <span class="slide-indicator" id="indicador">1 / 7</span>
+    <button class="btn-nav" id="btnProximo" onclick="mudarSlide(1)">
+      Próximo <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+<script src="../../js/navegacao_slides.js"></script>
