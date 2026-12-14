@@ -10,48 +10,48 @@ window.MATERIAIS_DATA = [
     id: 1,
     numero: "01",
     titulo: "Pensamento Computacional e Transformação Digital",
-    arquivo: "PCTD/index.html"
+    arquivo: "UC-PCTD/index.html"
   },
   {
     id: 2,
     numero: "02",
     titulo: "Algoritmos e Programação",
-    arquivo: "ALGPROG/index.html"
+    arquivo: "UC-ALGPROG/index.html"
   },
   {
     id: 3,
     numero: "03",
     titulo: "Análise de Dados e Big Data",
-    arquivo: "ADBD/index.html"
+    arquivo: "UC-ADBD/index.html"
   },
   {
     id: 4,
     numero: "04",
     titulo: "Banco de Dados",
-    arquivo: "BANDAD/index.html"
+    arquivo: "UC-BANDAD/index.html"
   },
   {
     id: 5,
     numero: "05",
     titulo: "Estruturas de Dados",
-    arquivo: "ESTDAD/index.html"
+    arquivo: "UC-ESTDAD/index.html"
   },
   {
     id: 6,
     numero: "06",
     titulo: "Algoritmos e Programação(Semipresencial)",
-    arquivo: "ALGPROGSEMI/index.html"
+    arquivo: "UC-ALGPROGSEMI/index.html"
   },
   {
     id: 7,
     numero: "07",
     titulo: "Projeto e Engenharia de Software (Semipresencial)",
-    arquivo: "PRJENGSOFSEMI/index.html"
+    arquivo: "UC-PRJENGSOFSEMI/index.html"
   },
   {
     id: 8,
     numero: "08",
     titulo: "Inovação e Criatividade em Projetos Digitais (Semipresencial)",
-    arquivo: "INOVCRiATSEMI/index.html"
+    arquivo: "UC-INOVCRiATSEMI/index.html"
   },
 ];
