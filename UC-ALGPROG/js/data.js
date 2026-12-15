@@ -21,7 +21,7 @@ window.AULAS_DATA = [
   {
     id: 2,
     numero: "02",
-    titulo: "Ammbiente Java , variáveis, tipos, operadores, entrada e saída",
+    titulo: "Ambiente Java , variáveis, tipos, operadores, entrada e saída",
     arquivo: "aulas/aula-02/aula-02.html"
   },
   {
